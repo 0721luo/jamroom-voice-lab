@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+
+# 音频样本与产物（体积较大，单独上传到仓库根目录）
+*.wav
+output/*.json
