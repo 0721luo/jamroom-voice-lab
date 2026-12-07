@@ -1,0 +1,15 @@
+{
+  "name": "jamroom-voice-lab",
+  "version": "0.1.0",
+  "private": false,
+  "description": "JamRoom song synthesis: separate vocals from a song, extract the original melody, and re-synthesize the vocal with each person's own voice and words (accompaniment untouched).",
+  "type": "module",
+  "scripts": {
+    "lab": "node src/voice-lab.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "keywords": ["audio", "psola", "voice-conversion", "karaoke", "web-audio"]
+}
